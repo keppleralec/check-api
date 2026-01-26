@@ -8,4 +8,6 @@ API simples em **Node.js + Express** para verificar se um site está online, ret
 - Axios
 - Vercel
 
-## 📌 Endpoint
+## ▶️ Como usar
+Envie a URL do site como **query parameter** chamado `url`.
+/check?url=https://www.google.com
